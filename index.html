@@ -3133,7 +3133,12 @@ const CALENDARIO_TRI={titulo:'Avisos',etapas:[
   {nome:'2ª chamada da Avaliação 2',ini:'2026-11-19',det:'No período da tarde'},
   {nome:'Recuperação 1',ini:'2026-11-24',det:'Português, História, Inglês'},
   {nome:'Recuperação 2',ini:'2026-11-26',det:'Matemática, Geografia e Ciências'},
-  {nome:'Entrega dos boletins',ini:'2026-12-08'},
+  {nome:'Test',subj:'ing',ini:'2026-11-27',det:'Chapter 8 (Are you nuts?). Na mesma aula, a professora confere o chapter 8'},
+  {nome:'Atividades recreativas e Intersalas',ini:'2026-11-30',fim:'2026-12-04',det:'Semana sem aulas normais'},
+  {nome:'Intersalas do 7º ano',ini:'2026-11-30',det:'Vôlei e futsal. Uniforme obrigatório'},
+  {nome:'Intersalas do 7º ano',ini:'2026-12-02',det:'Vôlei e futsal. Uniforme obrigatório'},
+  {nome:'Aulas normais',ini:'2026-12-07',fim:'2026-12-08',det:'Últimos dias de aula, com revisão'},
+  {nome:'Entrega dos boletins',ini:'2026-12-08',det:'Último dia de aula. Os boletins são entregues no fim do horário'},
   {nome:'Exame final',ini:'2026-12-09',fim:'2026-12-15'},
   {nome:'Resultado final',ini:'2026-12-16'}
 ]};
@@ -3425,6 +3430,48 @@ const SEED_WEEKS = [
      P('his','Fazer a tarefa das <b>páginas 27 e 28</b> de História. É para a próxima aula, quarta 11/11','2026-11-11'),
      P('geo','Estudar para a avaliação de Geografia, terça 10/11 (volume 4, capítulo 10: o Sudeste do Brasil)','2026-11-10'),
      P('ing','Finalizar o Let’s practice II de Inglês (chapter 8: Are you nuts?). É para a próxima aula, terça 10/11','2026-11-10')]}
+  ]
+ },
+ {
+  // chegou na quinta 26/11: o que ja passou fica so no Conteudo, para nao aparecer como esquecido
+  id:'2026-11-22', label:'23 a 27 de novembro', roteiro:'Roteiro 19 · semana 1 · 7º ano D',
+  topics:'Português: conjunções coordenadas, com exercícios de fixação no livro, conjunções subordinadas, trabalho do livro do 3º trimestre e apresentação do trabalho para a turma (livro 4, capítulo 10: seguindo as regras, a comunicação e os textos normativos). Tarefa: Testando, páginas 121 a 129.<br>Matemática: atividades em sala, revisão de conteúdos, recuperação e correção das atividades (volume 4, capítulo 11: círculo e circunferência, e capítulo 12: comprimento, área e volume de polígonos). Tarefa: estudar para a recuperação.<br>História: a corrida do ouro e o povoamento das Gerais (volume 4: expansão das fronteiras da América portuguesa).<br>Geografia: economia da Região Sul (agropecuária e indústria, produção de energia e turismo) e atividades das páginas 68, 69 e 71 (volume 4, capítulo 11: Brasil Austral, a Região Sul). Tarefa: páginas 62 e 67.<br>Ciências: MasterChef de Ciências, um café da manhã saudável feito em grupo (segunda 23/11, 1ª e 2ª aula, 50 pontos), e conceito de saúde e condições para ter saúde (volume 4, capítulos 9 e 10: alimentação equilibrada e saúde individual e coletiva). Tarefa: visto na atividade de vitaminas.<br>Inglês: lista de exercícios avaliativa, correção, Test e verificação do chapter 8.<br>Espanhol: apresentação do trabalho trimestral sobre Salud y bienestar, que vale 100 pontos.<br>Filosofia: apresentação dos trabalhos em grupo sobre Liberdade, que valem 100 pontos, e entrega dos textos e cartazes (capítulo 5: Liberdade).<br>Educação Física: treinos para o Intersalas.<br>Ensino Religioso: dinâmicas socioemocionais.<br>Arte: aula prática de scrapbook, com uma fotografia atual impressa em papel e folhas com estampas e figurinhas.<br>Projeto de Vida: visto do caderno com os registros das aulas Atitude empreendedora, Mundo dos pets, Valores e atitudes, O trabalho, Riquezas e pobrezas e Lixo, consumo e sustentabilidade (50 pontos do caderno e 10 de participação).',
+  days:[
+   {k:'dom',date:'2026-11-22',tasks:[]},
+   {k:'seg',date:'2026-11-23',tasks:[]},
+   {k:'ter',date:'2026-11-24',tasks:[]},
+   {k:'qua',date:'2026-11-25',tasks:[]},
+   {k:'qui',date:'2026-11-26',tasks:[
+     P('ing','Estudar para o Test de Inglês (chapter 8: Are you nuts?). Pelo roteiro, é na aula de sexta 27/11, e a professora também confere o chapter 8 do livro','2026-11-27'),
+     P('por','Preparar a apresentação do trabalho do livro do 3º trimestre (Prisioneiros na Biblioteca) para a turma. Pelo roteiro, é na última aula de Português da semana, sexta 27/11','2026-11-27'),
+     P('por','Fazer o Testando de Português, <b>páginas 121 a 129</b>. É a tarefa desta semana: deixar pronto para a última aula de Português, sexta 27/11','2026-11-27'),
+     P('geo','Fazer a tarefa das <b>páginas 62 e 67</b> de Geografia. Deixar pronta para a última aula de Geografia, sexta 27/11','2026-11-27')]},
+   {k:'sex',date:'2026-11-27',tasks:[]}
+  ]
+ },
+ {
+  id:'2026-11-29', label:'30 de novembro a 4 de dezembro', roteiro:'Roteiro 19 · semana 2 · 7º ano D',
+  topics:'Atividades recreativas e Intersalas: semana sem aulas normais, com momentos de integração e trabalho em equipe.<br>Intersalas do 6º e 7º anos: vôlei e futsal, segunda 30/11 e quarta 02/12. Uniforme obrigatório.<br>Espanhol: continuação das apresentações dos trabalhos sobre Salud y bienestar.',
+  days:[
+   {k:'dom',date:'2026-11-29',tasks:[]},
+   {k:'seg',date:'2026-11-30',tasks:[]},
+   {k:'ter',date:'2026-12-01',tasks:[]},
+   {k:'qua',date:'2026-12-02',tasks:[]},
+   {k:'qui',date:'2026-12-03',tasks:[]},
+   {k:'sex',date:'2026-12-04',tasks:[]}
+  ]
+ },
+ {
+  id:'2026-12-06', label:'7 a 11 de dezembro', roteiro:'Roteiro 19 · semana 3 · 7º ano D',
+  topics:'Português: atividades de revisão em sala.<br>Matemática: revisão de conteúdos.<br>Ciências: saúde coletiva e doenças negligenciadas, e vacinação e pandemias (volume 4).<br>Inglês: The Ultimate English Challenge.<br>Educação Física: brincadeiras antigas no pátio.<br>Ensino Religioso: fechamento das atividades.<br>Projeto de Vida: organização, critérios de compra e atenção ao redor (retomada).<br>Aulas só na segunda 07/12 e na terça 08/12. Terça é o último dia de aula, com a entrega dos boletins no fim do horário. De 09 a 15/12 é o exame final.',
+  days:[
+   {k:'dom',date:'2026-12-06',tasks:[
+     P('pdv','Responder no caderno de Projeto de Vida: qual é a importância de fazer uma lista ou estabelecer critérios antes de ir às compras com a sua família? Trazer a sua opinião para compartilhar na aula de terça 08/12','2026-12-08')]},
+   {k:'seg',date:'2026-12-07',tasks:[]},
+   {k:'ter',date:'2026-12-08',tasks:[]},
+   {k:'qua',date:'2026-12-09',tasks:[]},
+   {k:'qui',date:'2026-12-10',tasks:[]},
+   {k:'sex',date:'2026-12-11',tasks:[]}
   ]
  }
 ];
